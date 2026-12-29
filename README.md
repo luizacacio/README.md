@@ -18,4 +18,4 @@ I work on enterprise AI systems, with an emphasis on architecture, agentic syste
 
 ## Contact
 
-[LinkedIn]([[(https://www.linkedin.com/in/luizfelipeacacio)]) · [Email](mailto:luizfelipeacacio@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/luizfelipeacacio) · [Email](mailto:luizfelipeacacio@gmail.com)
