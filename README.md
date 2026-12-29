@@ -5,7 +5,6 @@
 I work on enterprise AI systems, with an emphasis on architecture, agentic systems, and governance. My focus is on designing AI solutions that can grow, adapt, and remain reliable over time.
 
 📍 Pará, Brazil · Open to remote roles in IT infrastructure and AI engineering
-## Skills
 
 ---
 
@@ -19,4 +18,4 @@ I work on enterprise AI systems, with an emphasis on architecture, agentic syste
 
 ## Contact
 
-[LinkedIn]([https://www.linkedin.com/in/YOUR-USERNAME](https://www.linkedin.com/in/luizfelipeacacio/)) · [Email](mailto:luizfelipeacacio@gmail.com)
+[LinkedIn]([[(https://www.linkedin.com/in/luizfelipeacacio)]) · [Email](mailto:luizfelipeacacio@gmail.com)
